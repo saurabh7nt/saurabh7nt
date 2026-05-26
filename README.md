@@ -222,7 +222,8 @@ Backend Development     ███████████████░░░�
 | CKA — Certified Kubernetes Administrator | Linux Foundation | 🔄 In Progress |
 | AWS Certified Cloud Practitioner (CLF-C02) | Udemy / AWS | ✅ Completed |
 | Kubernetes Certified Application Developer (CKAD) | Udemy | ✅ Completed |
-
+| Github Actions The Complete Guide | Udemy | ✅ Completed |
+| Go: The Complete Developer's Guide (Golang)| Udemy | ✅ Completed |
 
 ---
 
